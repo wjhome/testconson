@@ -1,0 +1,56 @@
+{
+  "name": "conson-client",
+  "version": "1.5.9",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "bootstrap": "^4.6.2",
+    "bootstrap-vue": "^2.23.1",
+    "esbuild": "^0.24.0",
+    "firebase": "^9.23.0",
+    "html2pdf.js": "^0.10.2",
+    "lodash": "^4.17.21",
+    "luxon": "^3.5.0",
+    "pinia": "^2.0.16",
+    "vue": "^2.7.7",
+    "vue-router": "^3.6.5",
+    "vue-select": "^3.20.3",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@trivago/prettier-plugin-sort-imports": "^4.3.0",
+    "@vitejs/plugin-legacy": "^6.0.0",
+    "@vitejs/plugin-vue2": "^2.3.3",
+    "@vue/compiler-sfc": "^3.5.12",
+    "prettier": "^3.3.3",
+    "terser": "^5.14.2",
+    "vite": "^6.0.1"
+  },
+  "prettier": {
+    "$schema": "https://json.schemastore.org/prettierrc",
+    "arrowParens": "avoid",
+    "printWidth": 120,
+    "semi": true,
+    "singleQuote": true,
+    "tabWidth": 2,
+    "trailingComma": "es5",
+    "importOrder": [
+      "^@core/(.*)$",
+      "^@server/(.*)$",
+      "^@ui/(.*)$",
+      "^[./]"
+    ],
+    "importOrderSeparation": true,
+    "importOrderSortSpecifiers": true,
+    "importOrderParserPlugins": [
+      "importAssertions"
+    ],
+    "plugins": [
+      "@trivago/prettier-plugin-sort-imports"
+    ]
+  }
+}
